@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.env
+.claude/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+uv.lock
+node_modules/
+dist/
+.DS_Store
+data/sources/source_status.json
+backend/db/*.db
+*.db
+cookies.txt
+logs/
